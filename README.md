@@ -1,2 +1,1 @@
 # Platform-Product-Analyst
-sdsd
